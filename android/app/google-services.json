@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "171144149561",
+    "project_id": "omni-play-app",
+    "storage_bucket": "omni-play-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:171144149561:android:082c5591cabba8cffb6be8",
+        "android_client_info": {
+          "package_name": "com.example.omni_play_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4kNXFxLHgodADrPAzzNH6fHzW2zSUSwA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
